@@ -2330,12 +2330,21 @@ period,period_label,series,activity,activity_label_en,activity_label_ro,activity
 2026-07-01,2026-07,_O,_O,Other activities,Alte activități,Egyéb tevékenységek,167.1,index_2021_100
 2026-07-01,2026-07,I55,I55,Accommodation,Cazare,Szállás,170,index_2021_100
 2026-07-01,2026-07,I56,I56,Food and beverage service activities,Alimentație publică,Vendéglátás,109.7,index_2021_100
-2026-08-01,2026-08,_T,_T,Total,Total,Összesen,121.8,index_2021_100
-2026-08-01,2026-08,I,I,Accommodation and food service activities,Hoteluri și restaurante,"Szálláshely-szolgáltatás, vendéglátás",125.8,index_2021_100
-2026-08-01,2026-08,R92_R93,R92_R93,Gambling and betting activities; sporting and other recreational activities,Jocuri de noroc și alte activități recreative,Szerencsejáték és egyéb szórakoztatási tevékenységek,84.8,index_2021_100
-2026-08-01,2026-08,N79,N79,"Travel agency, tour operator and other reservation service and related activities",Agenții de turism; servicii de rezervare ale operatorilor,Utazási iroda; utazásszervező foglalási szolgáltatás,85.6,index_2021_100
-2026-08-01,2026-08,S9602,S9602,Hairdressing and other beauty treatment,Coafură și alte tratamente de înfrumusețare,Fodrászat és egyéb szépségápolás,127.8,index_2021_100
-2026-08-01,2026-08,S9601,S9601,Washing and (dry-)cleaning of textile and fur products,Spălarea și curățarea (uscată) a textilelor și blănurilor,Textil és szőrmetermékek mosása és (száraz) tisztítása,198.9,index_2021_100
-2026-08-01,2026-08,_O,_O,Other activities,Alte activități,Egyéb tevékenységek,166.3,index_2021_100
-2026-08-01,2026-08,I55,I55,Accommodation,Cazare,Szállás,165.6,index_2021_100
-2026-08-01,2026-08,I56,I56,Food and beverage service activities,Alimentație publică,Vendéglátás,108.2,index_2021_100
+2026-08-01,2026-08,_T,_T,Total,Total,Összesen,121.4,index_2021_100
+2026-08-01,2026-08,I,I,Accommodation and food service activities,Hoteluri și restaurante,"Szálláshely-szolgáltatás, vendéglátás",126.4,index_2021_100
+2026-08-01,2026-08,R92_R93,R92_R93,Gambling and betting activities; sporting and other recreational activities,Jocuri de noroc și alte activități recreative,Szerencsejáték és egyéb szórakoztatási tevékenységek,84.3,index_2021_100
+2026-08-01,2026-08,N79,N79,"Travel agency, tour operator and other reservation service and related activities",Agenții de turism; servicii de rezervare ale operatorilor,Utazási iroda; utazásszervező foglalási szolgáltatás,86.7,index_2021_100
+2026-08-01,2026-08,S9602,S9602,Hairdressing and other beauty treatment,Coafură și alte tratamente de înfrumusețare,Fodrászat és egyéb szépségápolás,128.3,index_2021_100
+2026-08-01,2026-08,S9601,S9601,Washing and (dry-)cleaning of textile and fur products,Spălarea și curățarea (uscată) a textilelor și blănurilor,Textil és szőrmetermékek mosása és (száraz) tisztítása,200.1,index_2021_100
+2026-08-01,2026-08,_O,_O,Other activities,Alte activități,Egyéb tevékenységek,166.2,index_2021_100
+2026-08-01,2026-08,I55,I55,Accommodation,Cazare,Szállás,164.4,index_2021_100
+2026-08-01,2026-08,I56,I56,Food and beverage service activities,Alimentație publică,Vendéglátás,108.4,index_2021_100
+2026-09-01,2026-09,_T,_T,Total,Total,Összesen,119.8,index_2021_100
+2026-09-01,2026-09,I,I,Accommodation and food service activities,Hoteluri și restaurante,"Szálláshely-szolgáltatás, vendéglátás",126.6,index_2021_100
+2026-09-01,2026-09,R92_R93,R92_R93,Gambling and betting activities; sporting and other recreational activities,Jocuri de noroc și alte activități recreative,Szerencsejáték és egyéb szórakoztatási tevékenységek,80.8,index_2021_100
+2026-09-01,2026-09,N79,N79,"Travel agency, tour operator and other reservation service and related activities",Agenții de turism; servicii de rezervare ale operatorilor,Utazási iroda; utazásszervező foglalási szolgáltatás,97.5,index_2021_100
+2026-09-01,2026-09,S9602,S9602,Hairdressing and other beauty treatment,Coafură și alte tratamente de înfrumusețare,Fodrászat és egyéb szépségápolás,132.2,index_2021_100
+2026-09-01,2026-09,S9601,S9601,Washing and (dry-)cleaning of textile and fur products,Spălarea și curățarea (uscată) a textilelor și blănurilor,Textil és szőrmetermékek mosása és (száraz) tisztítása,212.8,index_2021_100
+2026-09-01,2026-09,_O,_O,Other activities,Alte activități,Egyéb tevékenységek,167.8,index_2021_100
+2026-09-01,2026-09,I55,I55,Accommodation,Cazare,Szállás,159.4,index_2021_100
+2026-09-01,2026-09,I56,I56,Food and beverage service activities,Alimentație publică,Vendéglátás,108.7,index_2021_100

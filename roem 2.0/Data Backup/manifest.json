@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T04:20:05+00:00",
+ "generated_at": "2026-11-29T04:20:06+00:00",
  "api": "https://roem-api.csaladen.es",
  "files": [
   {
@@ -39,16 +39,16 @@
    "tile": "activity_motor_trade_turnover",
    "dataset": "activity_motor_trade_turnover",
    "view": null,
-   "bytes": 287411,
-   "sha256": "3587bcd5b09a579ed22e293704b5b80c4e77b2adc59a899cd84a582717267118",
+   "bytes": 288519,
+   "sha256": "e43059bb253923a1e1a6dfdf82ea1334eefa16666a7d21beb76a006febc28694",
    "title": "Motor-vehicle trade turnover volume index (SA)",
    "source": "ins",
    "unit": "index_2021_100",
    "frequency": "M",
-   "rows": 1300,
-   "published": "2026-10-30T09:52:07.088474+00:00",
+   "rows": 1305,
+   "published": "2026-11-28T09:52:08.142208+00:00",
    "period_from": "2005-01-01",
-   "period_to": "2026-08-01"
+   "period_to": "2026-09-01"
   },
   {
    "file": "activity/activity_retail_turnover.csv",
@@ -71,48 +71,48 @@
    "tile": "activity_services_business_turnover",
    "dataset": "activity_services_business_turnover",
    "view": null,
-   "bytes": 652187,
-   "sha256": "189d83c4c425c7bf6e1c72836b0d3d010dd42ccab08301811813e7fa6e720f45",
+   "bytes": 656859,
+   "sha256": "1bf97f3dfa5e288d1c0f77508bbf3fed7bfe7f2a8ddec8394bb4893125d23246",
    "title": "Market services to enterprises",
    "source": "ins",
    "unit": "index_2021_100",
    "frequency": "M",
-   "rows": 3500,
-   "published": "2026-10-30T09:56:07.174906+00:00",
+   "rows": 3525,
+   "published": "2026-11-28T09:56:07.495683+00:00",
    "period_from": "2015-01-01",
-   "period_to": "2026-08-01"
+   "period_to": "2026-09-01"
   },
   {
    "file": "activity/activity_services_households_turnover.csv",
    "tile": "activity_services_households_turnover",
    "dataset": "activity_services_households_turnover",
    "view": null,
-   "bytes": 372064,
-   "sha256": "d35568c55aa1c977f091337959ad874b1a2cc14c8d0aff8c44c0fec85404d062",
+   "bytes": 373500,
+   "sha256": "3de55798917f438e992bfafccac842fbe86da6aeed6c16041c868cbe9ea611a8",
    "title": "Market services to households",
    "source": "ins",
    "unit": "index_2021_100",
    "frequency": "M",
-   "rows": 2340,
-   "published": "2026-10-30T09:54:07.120800+00:00",
+   "rows": 2349,
+   "published": "2026-11-28T09:54:07.164363+00:00",
    "period_from": "2005-01-01",
-   "period_to": "2026-08-01"
+   "period_to": "2026-09-01"
   },
   {
    "file": "activity/activity_wholesale_turnover.csv",
    "tile": "activity_wholesale_turnover",
    "dataset": "activity_wholesale_turnover",
    "view": null,
-   "bytes": 339612,
-   "sha256": "189091296689d15f51fb9d0f66c364f88f55ee7a8dc2e28eaee3721e3574015f",
+   "bytes": 341310,
+   "sha256": "55bce084629fea2848a1e1a9cb02828caf871712ce0c2cede7ee12a39d4ea171",
    "title": "Wholesale turnover volume index (SA)",
    "source": "ins",
    "unit": "index_2021_100",
    "frequency": "M",
-   "rows": 1800,
-   "published": "2026-10-30T09:48:07.615151+00:00",
+   "rows": 1809,
+   "published": "2026-11-28T09:48:07.647494+00:00",
    "period_from": "2010-01-01",
-   "period_to": "2026-08-01"
+   "period_to": "2026-09-01"
   },
   {
    "file": "energy/energy_crude_oil.csv",
@@ -120,15 +120,15 @@
    "dataset": "energy_crude_oil",
    "view": null,
    "bytes": 29811,
-   "sha256": "7aa4422d4368a86f2c635c6ac4e63fea2467b93019d0147b4c924a8f3c2e7016",
+   "sha256": "a33fec5540ceb8b8bcf247b6fedf0fafc23228ac7bd295ce6c377b66ac5a5e34",
    "title": "Crude oil prices (Brent and WTI)",
    "source": "yahoo",
    "unit": "usd_per_bbl",
    "frequency": "D",
    "rows": 456,
-   "published": "2026-11-27T04:35:08.130058+00:00",
+   "published": "2026-11-28T04:35:07.976230+00:00",
    "period_from": "2026-01-03",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "energy/energy_crude_oil_last30.csv",
@@ -136,15 +136,15 @@
    "dataset": "energy_crude_oil",
    "view": null,
    "bytes": 4020,
-   "sha256": "a0a12b1932afec68b64d17cc9e2a44ca1fd4232a9f0cd9cb6f34e75c495dcd91",
+   "sha256": "2e35bd3806b82279f81b53eabe6431bc26438eb419ae901f357b47089f7b7fae",
    "title": "Crude oil prices (Brent and WTI)",
    "source": "yahoo",
    "unit": "usd_per_bbl",
    "frequency": "D",
    "rows": 60,
-   "published": "2026-11-27T04:35:08.596292+00:00",
+   "published": "2026-11-28T04:35:08.236853+00:00",
    "period_from": "2026-10-16",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "energy/energy_gas_ttf.csv",
@@ -152,15 +152,15 @@
    "dataset": "energy_gas_ttf",
    "view": null,
    "bytes": 100180,
-   "sha256": "15a12679f371f82658ce69e30ed76d8a1ac3ff5b2ae78dae45788f04be1453ae",
+   "sha256": "e24332e9e404c58acba0fc83a1d3793bcfef47c4f39870146efb8792e1ac5247",
    "title": "TTF natural gas price",
    "source": "yahoo",
    "unit": "eur_per_mwh",
    "frequency": "D",
    "rows": 2291,
-   "published": "2026-11-27T04:40:07.991577+00:00",
+   "published": "2026-11-28T04:40:07.598413+00:00",
    "period_from": "2017-10-23",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "energy/energy_gas_ttf_last30.csv",
@@ -168,15 +168,15 @@
    "dataset": "energy_gas_ttf",
    "view": null,
    "bytes": 1355,
-   "sha256": "edf7a5f97f528ffbb183e6da736d0c1a58bdfcde9bc8db8adb3f79a045e27e10",
+   "sha256": "b1b1bde2c3f9f0063df483ee3020a4ec68924cac4fb3888eefefc645f75c4c6b",
    "title": "TTF natural gas price",
    "source": "yahoo",
    "unit": "eur_per_mwh",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-11-27T04:40:08.556175+00:00",
+   "published": "2026-11-28T04:40:08.120421+00:00",
    "period_from": "2026-10-16",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "external/external_current_account_balance.csv",
@@ -743,16 +743,16 @@
    "tile": "markets_bitcoin",
    "dataset": "markets_bitcoin",
    "view": null,
-   "bytes": 12496,
-   "sha256": "82adce4ddf274c2d7c76f19fe109bddabe3b93bf6c61160f0252f19db0d994ea",
+   "bytes": 12534,
+   "sha256": "c223d8d7189c3a7f71e82dab8e9876aee52b9fd16d8dbdf4be9ba638281dc71a",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
-   "rows": 329,
-   "published": "2026-11-28T00:40:08.406170+00:00",
+   "rows": 330,
+   "published": "2026-11-29T00:40:09.998246+00:00",
    "period_from": "2026-01-02",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "markets/markets_bitcoin_last30.csv",
@@ -760,15 +760,15 @@
    "dataset": "markets_bitcoin",
    "view": null,
    "bytes": 1176,
-   "sha256": "d3c681260a6a8e7c56f8479982da5e0b06322a525c1f021cdd2a2bfc889b5d9d",
+   "sha256": "0d6114abb232578fa0bab589bb9989e65eeed17b8e0785086ccf24f229e47c33",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-11-28T00:40:08.655011+00:00",
-   "period_from": "2026-10-28",
-   "period_to": "2026-11-26"
+   "published": "2026-11-29T00:40:10.477331+00:00",
+   "period_from": "2026-10-29",
+   "period_to": "2026-11-27"
   },
   {
    "file": "markets/markets_gold.csv",
@@ -776,15 +776,15 @@
    "dataset": "markets_gold",
    "view": null,
    "bytes": 9802,
-   "sha256": "579d2563d24ca1f274de35f1d41c79b3dcabe07745f71adaac21e71fb47c2ccc",
+   "sha256": "9b166d2aefe9595da46d39581d94615c6a9f1c0237c38e6f581df43bba9016d9",
    "title": "Gold price",
    "source": "yahoo",
    "unit": "usd_per_oz",
    "frequency": "D",
    "rows": 228,
-   "published": "2026-11-27T04:30:09.439879+00:00",
+   "published": "2026-11-28T04:30:08.983107+00:00",
    "period_from": "2026-01-03",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "markets/markets_gold_last30.csv",
@@ -792,15 +792,15 @@
    "dataset": "markets_gold",
    "view": null,
    "bytes": 1322,
-   "sha256": "51c6d2731d931fc66efac84d685190127b793735180c748c8802e6228946f30d",
+   "sha256": "2f233831f8512659713480acd12d51e29ffd59204bf11c1b58eed6e150ec2a9c",
    "title": "Gold price",
    "source": "yahoo",
    "unit": "usd_per_oz",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-11-27T04:30:09.909888+00:00",
+   "published": "2026-11-28T04:30:09.225182+00:00",
    "period_from": "2026-10-16",
-   "period_to": "2026-11-26"
+   "period_to": "2026-11-27"
   },
   {
    "file": "markets/markets_sp500.csv",
@@ -1043,16 +1043,16 @@
    "tile": "survey_sentiment",
    "dataset": "survey_sentiment",
    "view": null,
-   "bytes": 440676,
-   "sha256": "84e9b150d7fd43e12b0e458bda37d32f13f7de5009def44e6137700219977889",
+   "bytes": 441838,
+   "sha256": "9f5d9366e42535a24114fd4f01cb12b4d0a45126710084d4172c4c3e3953d92f",
    "title": "Economic sentiment and confidence indicators",
    "source": "ecfin",
    "unit": "balance",
    "frequency": "M",
-   "rows": 2656,
-   "published": "2026-10-30T08:00:17.736136+00:00",
+   "rows": 2663,
+   "published": "2026-11-28T08:00:15.046335+00:00",
    "period_from": "1991-07-01",
-   "period_to": "2026-10-01"
+   "period_to": "2026-11-01"
   },
   {
    "file": "trade/trade_by_country.csv",
