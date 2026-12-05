@@ -1,5 +1,4 @@
 period,period_label,series,value,unit
-2026-10-20,2026-10-20,_Z,5.3285,ron_per_eur
 2026-10-21,2026-10-21,_Z,5.3297,ron_per_eur
 2026-10-22,2026-10-22,_Z,5.3485,ron_per_eur
 2026-10-23,2026-10-23,_Z,5.3495,ron_per_eur
@@ -30,3 +29,4 @@ period,period_label,series,value,unit
 2026-11-27,2026-11-27,_Z,5.3434,ron_per_eur
 2026-12-02,2026-12-02,_Z,5.3394,ron_per_eur
 2026-12-03,2026-12-03,_Z,5.3421,ron_per_eur
+2026-12-04,2026-12-04,_Z,5.3489,ron_per_eur
