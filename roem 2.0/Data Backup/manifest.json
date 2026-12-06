@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:20:05+00:00",
+ "generated_at": "2026-12-06T04:20:05+00:00",
  "api": "https://roem-api.csaladen.es",
  "files": [
   {
@@ -151,32 +151,32 @@
    "tile": "energy_gas_ttf",
    "dataset": "energy_gas_ttf",
    "view": null,
-   "bytes": 100313,
-   "sha256": "6556eeea3ba1fd79a52685157992b3df8f119e7adf77e52dcaee54f1a4ce01ff",
+   "bytes": 100356,
+   "sha256": "cb51a2e71f87e0f8784dca80bfaf6f73334fd8504581f4ff275d43e44944ad88",
    "title": "TTF natural gas price",
    "source": "yahoo",
    "unit": "eur_per_mwh",
    "frequency": "D",
-   "rows": 2294,
-   "published": "2026-12-04T04:40:07.439200+00:00",
+   "rows": 2295,
+   "published": "2026-12-05T04:40:07.713633+00:00",
    "period_from": "2017-10-23",
-   "period_to": "2026-12-02"
+   "period_to": "2026-12-03"
   },
   {
    "file": "energy/energy_gas_ttf_last30.csv",
    "tile": "energy_gas_ttf_last30",
    "dataset": "energy_gas_ttf",
    "view": null,
-   "bytes": 1357,
-   "sha256": "08a1c78480a4f592c69c904a25616553426c90d0d26a2faf92c3a35a78c37324",
+   "bytes": 1356,
+   "sha256": "77797969de4e57554f3ef9e97de2bfc286230195031d2751ecda38fef30c13c7",
    "title": "TTF natural gas price",
    "source": "yahoo",
    "unit": "eur_per_mwh",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-12-04T04:40:08.028259+00:00",
-   "period_from": "2026-10-21",
-   "period_to": "2026-12-02"
+   "published": "2026-12-05T04:40:08.258122+00:00",
+   "period_from": "2026-10-22",
+   "period_to": "2026-12-03"
   },
   {
    "file": "external/external_current_account_balance.csv",
@@ -743,16 +743,16 @@
    "tile": "markets_bitcoin",
    "dataset": "markets_bitcoin",
    "view": null,
-   "bytes": 12762,
-   "sha256": "90fc541c8428bed50c4d0b0e90dbf023ad605800d4be0e49553c73067a36bbea",
+   "bytes": 12800,
+   "sha256": "5d9c4b1e0e5e65f5c01f6d16db0f11e2b6a5ab2f9019883997d0dfcf664ffe23",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
-   "rows": 336,
-   "published": "2026-12-05T00:40:09.736828+00:00",
+   "rows": 337,
+   "published": "2026-12-06T00:40:07.385703+00:00",
    "period_from": "2026-01-02",
-   "period_to": "2026-12-03"
+   "period_to": "2026-12-04"
   },
   {
    "file": "markets/markets_bitcoin_last30.csv",
@@ -760,15 +760,15 @@
    "dataset": "markets_bitcoin",
    "view": null,
    "bytes": 1177,
-   "sha256": "fc6a656d59d31c6f8b06d58348d6d793041c54a193c8e0e0efdc1d215d521a00",
+   "sha256": "49bf77a08992adafb48a42eb88efc5e744a526ee3e15ec96ec0a6a0a787b9965",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-12-05T00:40:10.179982+00:00",
-   "period_from": "2026-11-04",
-   "period_to": "2026-12-03"
+   "published": "2026-12-06T00:40:07.690953+00:00",
+   "period_from": "2026-11-05",
+   "period_to": "2026-12-04"
   },
   {
    "file": "markets/markets_gold.csv",

@@ -1,5 +1,4 @@
 period,period_label,series,value,unit
-2026-10-21,2026-10-21,_Z,87.426,eur_per_mwh
 2026-10-22,2026-10-22,_Z,90.043,eur_per_mwh
 2026-10-23,2026-10-23,_Z,93.853,eur_per_mwh
 2026-10-26,2026-10-26,_Z,96.681,eur_per_mwh
@@ -29,3 +28,4 @@ period,period_label,series,value,unit
 2026-11-30,2026-11-30,_Z,85.831,eur_per_mwh
 2026-12-01,2026-12-01,_Z,83.737,eur_per_mwh
 2026-12-02,2026-12-02,_Z,87.529,eur_per_mwh
+2026-12-03,2026-12-03,_Z,81.45,eur_per_mwh
