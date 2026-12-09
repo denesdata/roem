@@ -1829,3 +1829,18 @@ period,period_label,series,component,component_label_en,component_label_ro,compo
 2026-04-01,2026-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,103,index_same_period_prev_year_100
 2026-04-01,2026-Q2,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,101.8,index_same_period_prev_year_100
 2026-04-01,2026-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,107.7,index_same_period_prev_year_100
+2026-07-01,2026-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.3,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.5,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.4,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,98.3,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,104.2,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,98.5,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,99.1,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,108.2,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,118.2,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,99,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,99.6,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,97.9,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,102.7,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,102.4,index_same_period_prev_year_100
+2026-07-01,2026-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.2,index_same_period_prev_year_100
