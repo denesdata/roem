@@ -1744,133 +1744,148 @@ period,period_label,series,component,component_label_en,component_label_ro,compo
 2024-04-01,2024-Q2,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,101.1,index_prev_period_100
 2024-04-01,2024-Q2,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,102.2,index_prev_period_100
 2024-04-01,2024-Q2,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,96.7,index_prev_period_100
-2024-04-01,2024-Q2,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,94,index_prev_period_100
-2024-04-01,2024-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,109.4,index_prev_period_100
-2024-04-01,2024-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,100.1,index_prev_period_100
-2024-04-01,2024-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,99.6,index_prev_period_100
-2024-04-01,2024-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.1,index_prev_period_100
-2024-04-01,2024-Q2,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,99.8,index_prev_period_100
-2024-04-01,2024-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,95.8,index_prev_period_100
+2024-04-01,2024-Q2,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,94.1,index_prev_period_100
+2024-04-01,2024-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,109.3,index_prev_period_100
+2024-04-01,2024-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,100,index_prev_period_100
+2024-04-01,2024-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,98,index_prev_period_100
+2024-04-01,2024-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,97.9,index_prev_period_100
+2024-04-01,2024-Q2,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,99.7,index_prev_period_100
+2024-04-01,2024-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,95,index_prev_period_100
 2024-04-01,2024-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,101.4,index_prev_period_100
 2024-04-01,2024-Q2,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,102.7,index_prev_period_100
-2024-04-01,2024-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,100.7,index_prev_period_100
-2024-07-01,2024-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.2,index_prev_period_100
-2024-07-01,2024-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,99.3,index_prev_period_100
-2024-07-01,2024-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,99.2,index_prev_period_100
-2024-07-01,2024-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.1,index_prev_period_100
-2024-07-01,2024-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,91.6,index_prev_period_100
-2024-07-01,2024-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,101.4,index_prev_period_100
-2024-07-01,2024-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,101.9,index_prev_period_100
-2024-07-01,2024-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,95.7,index_prev_period_100
-2024-07-01,2024-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,98.6,index_prev_period_100
-2024-07-01,2024-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.4,index_prev_period_100
-2024-07-01,2024-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,95.3,index_prev_period_100
-2024-07-01,2024-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,104.9,index_prev_period_100
-2024-07-01,2024-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,95.8,index_prev_period_100
+2024-04-01,2024-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,100.8,index_prev_period_100
+2024-07-01,2024-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.1,index_prev_period_100
+2024-07-01,2024-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,99.2,index_prev_period_100
+2024-07-01,2024-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.9,index_prev_period_100
+2024-07-01,2024-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,98.7,index_prev_period_100
+2024-07-01,2024-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,91,index_prev_period_100
+2024-07-01,2024-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,101.9,index_prev_period_100
+2024-07-01,2024-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,102,index_prev_period_100
+2024-07-01,2024-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,94.6,index_prev_period_100
+2024-07-01,2024-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,97.5,index_prev_period_100
+2024-07-01,2024-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.7,index_prev_period_100
+2024-07-01,2024-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,95.2,index_prev_period_100
+2024-07-01,2024-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,106.4,index_prev_period_100
+2024-07-01,2024-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,95.6,index_prev_period_100
 2024-07-01,2024-Q3,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,94.4,index_prev_period_100
-2024-07-01,2024-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,96.6,index_prev_period_100
+2024-07-01,2024-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,96.3,index_prev_period_100
 2024-10-01,2024-Q4,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,101,index_prev_period_100
-2024-10-01,2024-Q4,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,104.3,index_prev_period_100
+2024-10-01,2024-Q4,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,104.5,index_prev_period_100
 2024-10-01,2024-Q4,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,102.5,index_prev_period_100
-2024-10-01,2024-Q4,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,101.6,index_prev_period_100
-2024-10-01,2024-Q4,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,100.5,index_prev_period_100
-2024-10-01,2024-Q4,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,106,index_prev_period_100
-2024-10-01,2024-Q4,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,108.1,index_prev_period_100
-2024-10-01,2024-Q4,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,103,index_prev_period_100
-2024-10-01,2024-Q4,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,97.7,index_prev_period_100
-2024-10-01,2024-Q4,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.8,index_prev_period_100
-2024-10-01,2024-Q4,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,101.3,index_prev_period_100
-2024-10-01,2024-Q4,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,88.1,index_prev_period_100
-2024-10-01,2024-Q4,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,104.6,index_prev_period_100
+2024-10-01,2024-Q4,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,101.9,index_prev_period_100
+2024-10-01,2024-Q4,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,100.7,index_prev_period_100
+2024-10-01,2024-Q4,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,105.2,index_prev_period_100
+2024-10-01,2024-Q4,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,107.9,index_prev_period_100
+2024-10-01,2024-Q4,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,104.3,index_prev_period_100
+2024-10-01,2024-Q4,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,98.9,index_prev_period_100
+2024-10-01,2024-Q4,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.9,index_prev_period_100
+2024-10-01,2024-Q4,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,101.4,index_prev_period_100
+2024-10-01,2024-Q4,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,87.8,index_prev_period_100
+2024-10-01,2024-Q4,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,104.7,index_prev_period_100
 2024-10-01,2024-Q4,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,106.1,index_prev_period_100
-2024-10-01,2024-Q4,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,105.9,index_prev_period_100
+2024-10-01,2024-Q4,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,106.2,index_prev_period_100
 2025-01-01,2025-Q1,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.1,index_prev_period_100
-2025-01-01,2025-Q1,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,95.1,index_prev_period_100
-2025-01-01,2025-Q1,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,97.8,index_prev_period_100
-2025-01-01,2025-Q1,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.3,index_prev_period_100
-2025-01-01,2025-Q1,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,109.8,index_prev_period_100
-2025-01-01,2025-Q1,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,88.7,index_prev_period_100
-2025-01-01,2025-Q1,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,89.7,index_prev_period_100
-2025-01-01,2025-Q1,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,105.1,index_prev_period_100
-2025-01-01,2025-Q1,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,105.1,index_prev_period_100
-2025-01-01,2025-Q1,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,106.2,index_prev_period_100
+2025-01-01,2025-Q1,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,95.2,index_prev_period_100
+2025-01-01,2025-Q1,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98,index_prev_period_100
+2025-01-01,2025-Q1,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.4,index_prev_period_100
+2025-01-01,2025-Q1,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,110.3,index_prev_period_100
+2025-01-01,2025-Q1,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,88.9,index_prev_period_100
+2025-01-01,2025-Q1,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,89.9,index_prev_period_100
+2025-01-01,2025-Q1,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,105.6,index_prev_period_100
+2025-01-01,2025-Q1,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,107.2,index_prev_period_100
+2025-01-01,2025-Q1,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,106.1,index_prev_period_100
 2025-01-01,2025-Q1,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,103.4,index_prev_period_100
-2025-01-01,2025-Q1,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,121.9,index_prev_period_100
-2025-01-01,2025-Q1,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,102,index_prev_period_100
+2025-01-01,2025-Q1,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,121.4,index_prev_period_100
+2025-01-01,2025-Q1,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,102.1,index_prev_period_100
 2025-01-01,2025-Q1,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,101.1,index_prev_period_100
-2025-01-01,2025-Q1,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,100.7,index_prev_period_100
-2025-04-01,2025-Q2,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.5,index_prev_period_100
-2025-04-01,2025-Q2,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,103.1,index_prev_period_100
-2025-04-01,2025-Q2,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,101.2,index_prev_period_100
-2025-04-01,2025-Q2,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,100.6,index_prev_period_100
-2025-04-01,2025-Q2,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,91,index_prev_period_100
+2025-01-01,2025-Q1,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,100.8,index_prev_period_100
+2025-04-01,2025-Q2,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.6,index_prev_period_100
+2025-04-01,2025-Q2,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,103.2,index_prev_period_100
+2025-04-01,2025-Q2,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,101.4,index_prev_period_100
+2025-04-01,2025-Q2,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,100.9,index_prev_period_100
+2025-04-01,2025-Q2,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,91.3,index_prev_period_100
 2025-04-01,2025-Q2,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,107,index_prev_period_100
-2025-04-01,2025-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,109.2,index_prev_period_100
-2025-04-01,2025-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,97.2,index_prev_period_100
-2025-04-01,2025-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,100.3,index_prev_period_100
-2025-04-01,2025-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,99.6,index_prev_period_100
+2025-04-01,2025-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,109,index_prev_period_100
+2025-04-01,2025-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,97.1,index_prev_period_100
+2025-04-01,2025-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,98.4,index_prev_period_100
+2025-04-01,2025-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,99.2,index_prev_period_100
 2025-04-01,2025-Q2,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,102.1,index_prev_period_100
-2025-04-01,2025-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,94.6,index_prev_period_100
-2025-04-01,2025-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,99.8,index_prev_period_100
+2025-04-01,2025-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,93.6,index_prev_period_100
+2025-04-01,2025-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,99.9,index_prev_period_100
 2025-04-01,2025-Q2,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,99.2,index_prev_period_100
-2025-04-01,2025-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.7,index_prev_period_100
-2025-07-01,2025-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,99.9,index_prev_period_100
-2025-07-01,2025-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.9,index_prev_period_100
-2025-07-01,2025-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,99.2,index_prev_period_100
-2025-07-01,2025-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.4,index_prev_period_100
-2025-07-01,2025-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,104.7,index_prev_period_100
-2025-07-01,2025-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,99.2,index_prev_period_100
-2025-07-01,2025-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,99.2,index_prev_period_100
-2025-07-01,2025-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,104.6,index_prev_period_100
-2025-07-01,2025-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,101.6,index_prev_period_100
-2025-07-01,2025-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,101.1,index_prev_period_100
-2025-07-01,2025-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,102.1,index_prev_period_100
-2025-07-01,2025-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,95.1,index_prev_period_100
-2025-07-01,2025-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,102.9,index_prev_period_100
+2025-04-01,2025-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.8,index_prev_period_100
+2025-07-01,2025-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,99.7,index_prev_period_100
+2025-07-01,2025-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.4,index_prev_period_100
+2025-07-01,2025-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.5,index_prev_period_100
+2025-07-01,2025-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,98.5,index_prev_period_100
+2025-07-01,2025-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,103.1,index_prev_period_100
+2025-07-01,2025-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,99.9,index_prev_period_100
+2025-07-01,2025-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,99.4,index_prev_period_100
+2025-07-01,2025-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,102,index_prev_period_100
+2025-07-01,2025-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,99.8,index_prev_period_100
+2025-07-01,2025-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,101.8,index_prev_period_100
+2025-07-01,2025-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,102,index_prev_period_100
+2025-07-01,2025-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,97.5,index_prev_period_100
+2025-07-01,2025-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,102.7,index_prev_period_100
 2025-07-01,2025-Q3,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,101.6,index_prev_period_100
-2025-07-01,2025-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,105.2,index_prev_period_100
-2025-10-01,2025-Q4,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,98.3,index_prev_period_100
-2025-10-01,2025-Q4,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.6,index_prev_period_100
-2025-10-01,2025-Q4,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.8,index_prev_period_100
-2025-10-01,2025-Q4,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.2,index_prev_period_100
-2025-10-01,2025-Q4,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,93.4,index_prev_period_100
-2025-10-01,2025-Q4,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,90.4,index_prev_period_100
-2025-10-01,2025-Q4,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,87.1,index_prev_period_100
-2025-10-01,2025-Q4,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,97.6,index_prev_period_100
-2025-10-01,2025-Q4,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,100.3,index_prev_period_100
-2025-10-01,2025-Q4,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,100.1,index_prev_period_100
+2025-07-01,2025-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.5,index_prev_period_100
+2025-10-01,2025-Q4,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,98.5,index_prev_period_100
+2025-10-01,2025-Q4,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.9,index_prev_period_100
+2025-10-01,2025-Q4,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,99.2,index_prev_period_100
+2025-10-01,2025-Q4,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.8,index_prev_period_100
+2025-10-01,2025-Q4,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,94.2,index_prev_period_100
+2025-10-01,2025-Q4,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,89.5,index_prev_period_100
+2025-10-01,2025-Q4,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,86.8,index_prev_period_100
+2025-10-01,2025-Q4,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,99.9,index_prev_period_100
+2025-10-01,2025-Q4,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,102.1,index_prev_period_100
+2025-10-01,2025-Q4,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,99.9,index_prev_period_100
 2025-10-01,2025-Q4,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,100.6,index_prev_period_100
-2025-10-01,2025-Q4,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,93.6,index_prev_period_100
-2025-10-01,2025-Q4,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,98,index_prev_period_100
+2025-10-01,2025-Q4,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,92.9,index_prev_period_100
+2025-10-01,2025-Q4,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,98.2,index_prev_period_100
 2025-10-01,2025-Q4,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,99.4,index_prev_period_100
-2025-10-01,2025-Q4,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,95.4,index_prev_period_100
-2026-01-01,2026-Q1,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,99.9,index_prev_period_100
+2025-10-01,2025-Q4,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,95.9,index_prev_period_100
+2026-01-01,2026-Q1,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,99.8,index_prev_period_100
 2026-01-01,2026-Q1,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,99.2,index_prev_period_100
-2026-01-01,2026-Q1,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.8,index_prev_period_100
-2026-01-01,2026-Q1,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,97.9,index_prev_period_100
-2026-01-01,2026-Q1,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,109.1,index_prev_period_100
-2026-01-01,2026-Q1,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,110.5,index_prev_period_100
-2026-01-01,2026-Q1,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,120.4,index_prev_period_100
-2026-01-01,2026-Q1,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,96.8,index_prev_period_100
-2026-01-01,2026-Q1,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,99.2,index_prev_period_100
-2026-01-01,2026-Q1,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,100.6,index_prev_period_100
+2026-01-01,2026-Q1,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.9,index_prev_period_100
+2026-01-01,2026-Q1,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,98.1,index_prev_period_100
+2026-01-01,2026-Q1,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,109.6,index_prev_period_100
+2026-01-01,2026-Q1,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,110.8,index_prev_period_100
+2026-01-01,2026-Q1,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,120.7,index_prev_period_100
+2026-01-01,2026-Q1,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,97.7,index_prev_period_100
+2026-01-01,2026-Q1,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,101.6,index_prev_period_100
+2026-01-01,2026-Q1,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,100.5,index_prev_period_100
 2026-01-01,2026-Q1,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,98.2,index_prev_period_100
-2026-01-01,2026-Q1,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,118.1,index_prev_period_100
-2026-01-01,2026-Q1,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,101,index_prev_period_100
+2026-01-01,2026-Q1,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,117.4,index_prev_period_100
+2026-01-01,2026-Q1,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,101.1,index_prev_period_100
 2026-01-01,2026-Q1,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,100.5,index_prev_period_100
-2026-01-01,2026-Q1,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,102.3,index_prev_period_100
-2026-04-01,2026-Q2,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100,index_prev_period_100
-2026-04-01,2026-Q2,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,98.8,index_prev_period_100
-2026-04-01,2026-Q2,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,98.5,index_prev_period_100
-2026-04-01,2026-Q2,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,98.7,index_prev_period_100
-2026-04-01,2026-Q2,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,95.7,index_prev_period_100
+2026-01-01,2026-Q1,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,102.5,index_prev_period_100
+2026-04-01,2026-Q2,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,100.2,index_prev_period_100
+2026-04-01,2026-Q2,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,99.1,index_prev_period_100
+2026-04-01,2026-Q2,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,99,index_prev_period_100
+2026-04-01,2026-Q2,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,99.3,index_prev_period_100
+2026-04-01,2026-Q2,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,96.6,index_prev_period_100
 2026-04-01,2026-Q2,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,97.3,index_prev_period_100
-2026-04-01,2026-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,92.7,index_prev_period_100
-2026-04-01,2026-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,108.9,index_prev_period_100
-2026-04-01,2026-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,116.6,index_prev_period_100
-2026-04-01,2026-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,101.4,index_prev_period_100
+2026-04-01,2026-Q2,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,92.6,index_prev_period_100
+2026-04-01,2026-Q2,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,108.6,index_prev_period_100
+2026-04-01,2026-Q2,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,114.1,index_prev_period_100
+2026-04-01,2026-Q2,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,100.9,index_prev_period_100
 2026-04-01,2026-Q2,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,100.1,index_prev_period_100
-2026-04-01,2026-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,102.9,index_prev_period_100
-2026-04-01,2026-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,101.6,index_prev_period_100
-2026-04-01,2026-Q2,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,101.2,index_prev_period_100
-2026-04-01,2026-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.4,index_prev_period_100
+2026-04-01,2026-Q2,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,101.3,index_prev_period_100
+2026-04-01,2026-Q2,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,101.7,index_prev_period_100
+2026-04-01,2026-Q2,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,101.1,index_prev_period_100
+2026-04-01,2026-Q2,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,104.5,index_prev_period_100
+2026-07-01,2026-Q3,B1GQ,B1GQ,Gross domestic product at market prices,Produsul Intern Brut,Bruttó hazai termék,na_item,102,index_prev_period_100
+2026-07-01,2026-Q3,P3,P3,Final consumption expenditure,Consum final,Végső fogyasztás,na_item,101.5,index_prev_period_100
+2026-07-01,2026-Q3,P41,P41,Actual individual consumption,Consum individual efectiv al gospodăriilor populației,Háztartások tényleges egyéni fogyasztása,na_item,101.7,index_prev_period_100
+2026-07-01,2026-Q3,P31_S14,P31_S14,Final consumption expenditure of household,Cheltuielile de consum final ale gospodăriilor populației,Háztartások végső fogyasztási kiadásai,na_item,102.1,index_prev_period_100
+2026-07-01,2026-Q3,P31_S15,P31_S15,Final consumption expenditure of NPISH,Cheltuielile de consum final ale instituțiilor non-profit care deservesc gospodăriile,A háztartásokat kiszolgáló nonprofit intézmények végső fogyasztási kiadásai,na_item,102,index_prev_period_100
+2026-07-01,2026-Q3,P31_S13,P31_S13,Individual consumption expenditure of general government,Cheltuielile de consum individual final ale administrației publice,A kormányzat egyéni végső fogyasztási kiadásai,na_item,100.2,index_prev_period_100
+2026-07-01,2026-Q3,P32_S13,P32_S13,Collective consumption expenditure of general government,Cheltuielile de consum colectiv final ale administrației publice,A kormányzat kollektív végső fogyasztási kiadásai,na_item,100.4,index_prev_period_100
+2026-07-01,2026-Q3,P5G,P5G,Gross capital formation,Formarea brută de capital,Bruttó tőkefelhalmozás,na_item,100.8,index_prev_period_100
+2026-07-01,2026-Q3,P51G,P51G,Gross fixed capital formation,Formarea brută de capital fix,Bruttó állóeszköz-felhalmozás,na_item,99.8,index_prev_period_100
+2026-07-01,2026-Q3,P6,P6,Exports of goods and services,Exporturi de bunuri și servicii,Áruk és szolgáltatások exportja,na_item,98.5,index_prev_period_100
+2026-07-01,2026-Q3,P61,P61,Exports of goods,Exporturi de bunuri,Áruk exportja,na_item,101.3,index_prev_period_100
+2026-07-01,2026-Q3,P62,P62,Exports of services,Exporturi de servicii,Szolgáltatások exportja,na_item,88.8,index_prev_period_100
+2026-07-01,2026-Q3,P7,P7,Imports of goods and services,Importuri de bunuri și servicii,Áruk és szolgáltatások importja,na_item,100.9,index_prev_period_100
+2026-07-01,2026-Q3,P71,P71,Imports of goods,Importuri de bunuri,Áruk importja,na_item,100.6,index_prev_period_100
+2026-07-01,2026-Q3,P72,P72,Imports of services,Importuri de servicii,Szolgáltatások importja,na_item,101,index_prev_period_100
