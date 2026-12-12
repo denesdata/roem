@@ -471,3 +471,5 @@ period,period_label,series,benchmark,benchmark_label_en,benchmark_label_ro,bench
 2026-12-08,2026-12-08,wti,wti,WTI,WTI,WTI,82.29,usd_per_bbl
 2026-12-09,2026-12-09,brent,brent,Brent,Brent,Brent,89.7,usd_per_bbl
 2026-12-09,2026-12-09,wti,wti,WTI,WTI,WTI,82.01,usd_per_bbl
+2026-12-10,2026-12-10,brent,brent,Brent,Brent,Brent,90.18,usd_per_bbl
+2026-12-10,2026-12-10,wti,wti,WTI,WTI,WTI,81.91,usd_per_bbl
