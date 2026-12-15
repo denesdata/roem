@@ -1,0 +1,397 @@
+period,period_label,series,product,product_label_en,product_label_ro,product_label_hu,value,unit
+1990-01-01,1990,_T,_T,Total,Total,Összesen,63183.171,ktoe
+1990-01-01,1990,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,601.701,ktoe
+1990-01-01,1990,coal,coal,Coal,Cărbune,Szén,12703.32,ktoe
+1990-01-01,1990,electricity,electricity,Electricity,Energie electrică,Villamos energia,814.789,ktoe
+1990-01-01,1990,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,981.169,ktoe
+1990-01-01,1990,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,28838.457,ktoe
+1990-01-01,1990,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1990-01-01,1990,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,19243.735,ktoe
+1990-01-01,1990,other,other,Other,Altele,Egyéb,0,ktoe
+1990-01-01,1990,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1990-01-01,1990,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1991-01-01,1991,_T,_T,Total,Total,Összesen,51885.4,ktoe
+1991-01-01,1991,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,714.842,ktoe
+1991-01-01,1991,coal,coal,Coal,Cărbune,Szén,10229.348,ktoe
+1991-01-01,1991,electricity,electricity,Electricity,Energie electrică,Villamos energia,605.933,ktoe
+1991-01-01,1991,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1254.342,ktoe
+1991-01-01,1991,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,23797.571,ktoe
+1991-01-01,1991,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1991-01-01,1991,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,15283.364,ktoe
+1991-01-01,1991,other,other,Other,Altele,Egyéb,0,ktoe
+1991-01-01,1991,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1991-01-01,1991,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1992-01-01,1992,_T,_T,Total,Total,Összesen,46310.91,ktoe
+1992-01-01,1992,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,793.016,ktoe
+1992-01-01,1992,coal,coal,Coal,Cărbune,Szén,10714.325,ktoe
+1992-01-01,1992,electricity,electricity,Electricity,Energie electrică,Villamos energia,361.393,ktoe
+1992-01-01,1992,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1006.019,ktoe
+1992-01-01,1992,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,21194.776,ktoe
+1992-01-01,1992,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1992-01-01,1992,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,11977.742,ktoe
+1992-01-01,1992,other,other,Other,Altele,Egyéb,263.638,ktoe
+1992-01-01,1992,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1992-01-01,1992,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1993-01-01,1993,_T,_T,Total,Total,Összesen,45961.618,ktoe
+1993-01-01,1993,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,1156.158,ktoe
+1993-01-01,1993,coal,coal,Coal,Cărbune,Szén,10142.844,ktoe
+1993-01-01,1993,electricity,electricity,Electricity,Energie electrică,Villamos energia,161.049,ktoe
+1993-01-01,1993,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1097.85,ktoe
+1993-01-01,1993,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,20375.903,ktoe
+1993-01-01,1993,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1993-01-01,1993,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,13027.815,ktoe
+1993-01-01,1993,other,other,Other,Altele,Egyéb,0,ktoe
+1993-01-01,1993,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1993-01-01,1993,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1994-01-01,1994,_T,_T,Total,Total,Összesen,43246.769,ktoe
+1994-01-01,1994,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,1148.825,ktoe
+1994-01-01,1994,coal,coal,Coal,Cărbune,Szén,10404.795,ktoe
+1994-01-01,1994,electricity,electricity,Electricity,Energie electrică,Villamos energia,62.339,ktoe
+1994-01-01,1994,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1121.754,ktoe
+1994-01-01,1994,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,18558.985,ktoe
+1994-01-01,1994,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1994-01-01,1994,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,11914.22,ktoe
+1994-01-01,1994,other,other,Other,Altele,Egyéb,35.851,ktoe
+1994-01-01,1994,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1994-01-01,1994,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1995-01-01,1995,_T,_T,Total,Total,Összesen,46788.895,ktoe
+1995-01-01,1995,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,1360.991,ktoe
+1995-01-01,1995,coal,coal,Coal,Cărbune,Szén,10795.383,ktoe
+1995-01-01,1995,electricity,electricity,Electricity,Energie electrică,Villamos energia,25.709,ktoe
+1995-01-01,1995,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1435.34,ktoe
+1995-01-01,1995,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,19240.112,ktoe
+1995-01-01,1995,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,0,ktoe
+1995-01-01,1995,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,13566.69,ktoe
+1995-01-01,1995,other,other,Other,Altele,Egyéb,364.67,ktoe
+1995-01-01,1995,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1995-01-01,1995,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1996-01-01,1996,_T,_T,Total,Total,Összesen,47950.57,ktoe
+1996-01-01,1996,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2489.276,ktoe
+1996-01-01,1996,coal,coal,Coal,Cărbune,Szén,10746.867,ktoe
+1996-01-01,1996,electricity,electricity,Electricity,Energie electrică,Villamos energia,69.39,ktoe
+1996-01-01,1996,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1354.686,ktoe
+1996-01-01,1996,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,19418.487,ktoe
+1996-01-01,1996,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,357.524,ktoe
+1996-01-01,1996,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,13472.901,ktoe
+1996-01-01,1996,other,other,Other,Altele,Egyéb,41.44,ktoe
+1996-01-01,1996,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1996-01-01,1996,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1997-01-01,1997,_T,_T,Total,Total,Összesen,45018.489,ktoe
+1997-01-01,1997,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3354.615,ktoe
+1997-01-01,1997,coal,coal,Coal,Cărbune,Szén,9705.672,ktoe
+1997-01-01,1997,electricity,electricity,Electricity,Energie electrică,Villamos energia,19.003,ktoe
+1997-01-01,1997,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1505.503,ktoe
+1997-01-01,1997,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,15938.543,ktoe
+1997-01-01,1997,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1392.949,ktoe
+1997-01-01,1997,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,13073.997,ktoe
+1997-01-01,1997,other,other,Other,Altele,Egyéb,28.208,ktoe
+1997-01-01,1997,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1997-01-01,1997,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1998-01-01,1998,_T,_T,Total,Total,Összesen,41203.703,ktoe
+1998-01-01,1998,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3021.377,ktoe
+1998-01-01,1998,coal,coal,Coal,Cărbune,Szén,8070.941,ktoe
+1998-01-01,1998,electricity,electricity,Electricity,Energie electrică,Villamos energia,33.276,ktoe
+1998-01-01,1998,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1623.302,ktoe
+1998-01-01,1998,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,14984.652,ktoe
+1998-01-01,1998,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1368.96,ktoe
+1998-01-01,1998,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,12101.195,ktoe
+1998-01-01,1998,other,other,Other,Altele,Egyéb,0,ktoe
+1998-01-01,1998,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1998-01-01,1998,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+1999-01-01,1999,_T,_T,Total,Total,Összesen,36391.705,ktoe
+1999-01-01,1999,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2816.71,ktoe
+1999-01-01,1999,coal,coal,Coal,Cărbune,Szén,6851.922,ktoe
+1999-01-01,1999,electricity,electricity,Electricity,Energie electrică,Villamos energia,-71.109,ktoe
+1999-01-01,1999,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1572.657,ktoe
+1999-01-01,1999,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13731.019,ktoe
+1999-01-01,1999,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1340.843,ktoe
+1999-01-01,1999,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10141.997,ktoe
+1999-01-01,1999,other,other,Other,Altele,Egyéb,7.667,ktoe
+1999-01-01,1999,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+1999-01-01,1999,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2000-01-01,2000,_T,_T,Total,Total,Összesen,36756.989,ktoe
+2000-01-01,2000,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2763.16,ktoe
+2000-01-01,2000,coal,coal,Coal,Cărbune,Szén,7469.619,ktoe
+2000-01-01,2000,electricity,electricity,Electricity,Energie electrică,Villamos energia,-59.845,ktoe
+2000-01-01,2000,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1270.679,ktoe
+2000-01-01,2000,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13679.88,ktoe
+2000-01-01,2000,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1407.395,ktoe
+2000-01-01,2000,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10123.35,ktoe
+2000-01-01,2000,other,other,Other,Altele,Egyéb,102.752,ktoe
+2000-01-01,2000,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2000-01-01,2000,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2001-01-01,2001,_T,_T,Total,Total,Összesen,36992.611,ktoe
+2001-01-01,2001,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2134.589,ktoe
+2001-01-01,2001,coal,coal,Coal,Cărbune,Szén,7620.042,ktoe
+2001-01-01,2001,electricity,electricity,Electricity,Energie electrică,Villamos energia,-112.64,ktoe
+2001-01-01,2001,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1283.147,ktoe
+2001-01-01,2001,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13179.815,ktoe
+2001-01-01,2001,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1404.815,ktoe
+2001-01-01,2001,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,11252.548,ktoe
+2001-01-01,2001,other,other,Other,Altele,Egyéb,230.296,ktoe
+2001-01-01,2001,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2001-01-01,2001,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2002-01-01,2002,_T,_T,Total,Total,Összesen,38318.955,ktoe
+2002-01-01,2002,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2352.106,ktoe
+2002-01-01,2002,coal,coal,Coal,Cărbune,Szén,8774.162,ktoe
+2002-01-01,2002,electricity,electricity,Electricity,Energie electrică,Villamos energia,-245.4,ktoe
+2002-01-01,2002,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1379.708,ktoe
+2002-01-01,2002,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13628.74,ktoe
+2002-01-01,2002,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1422.098,ktoe
+2002-01-01,2002,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10878.228,ktoe
+2002-01-01,2002,other,other,Other,Altele,Egyéb,129.311,ktoe
+2002-01-01,2002,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2002-01-01,2002,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2003-01-01,2003,_T,_T,Total,Total,Összesen,39927.117,ktoe
+2003-01-01,2003,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,2843.675,ktoe
+2003-01-01,2003,coal,coal,Coal,Cărbune,Szén,9372.171,ktoe
+2003-01-01,2003,electricity,electricity,Electricity,Energie electrică,Villamos energia,-179.192,ktoe
+2003-01-01,2003,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1140.069,ktoe
+2003-01-01,2003,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,14729.342,ktoe
+2003-01-01,2003,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1265.52,ktoe
+2003-01-01,2003,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10649.006,ktoe
+2003-01-01,2003,other,other,Other,Altele,Egyéb,106.525,ktoe
+2003-01-01,2003,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2003-01-01,2003,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2004-01-01,2004,_T,_T,Total,Total,Összesen,39345.51,ktoe
+2004-01-01,2004,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3134.064,ktoe
+2004-01-01,2004,coal,coal,Coal,Cărbune,Szén,9246.597,ktoe
+2004-01-01,2004,electricity,electricity,Electricity,Energie electrică,Villamos energia,-101.634,ktoe
+2004-01-01,2004,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1419.867,ktoe
+2004-01-01,2004,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13937.317,ktoe
+2004-01-01,2004,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1431.126,ktoe
+2004-01-01,2004,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10174.393,ktoe
+2004-01-01,2004,other,other,Other,Altele,Egyéb,103.779,ktoe
+2004-01-01,2004,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2004-01-01,2004,wind,wind,Wind,Energie eoliană,Szélenergia,0,ktoe
+2005-01-01,2005,_T,_T,Total,Total,Összesen,38686.289,ktoe
+2005-01-01,2005,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3184.961,ktoe
+2005-01-01,2005,coal,coal,Coal,Cărbune,Szén,8757.059,ktoe
+2005-01-01,2005,electricity,electricity,Electricity,Energie electrică,Villamos energia,-249.613,ktoe
+2005-01-01,2005,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1737.477,ktoe
+2005-01-01,2005,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,13923.194,ktoe
+2005-01-01,2005,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1432.932,ktoe
+2005-01-01,2005,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9797.006,ktoe
+2005-01-01,2005,other,other,Other,Altele,Egyéb,103.254,ktoe
+2005-01-01,2005,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2005-01-01,2005,wind,wind,Wind,Energie eoliană,Szélenergia,0.02,ktoe
+2006-01-01,2006,_T,_T,Total,Total,Összesen,40097.996,ktoe
+2006-01-01,2006,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3184.723,ktoe
+2006-01-01,2006,coal,coal,Coal,Cărbune,Szén,9485.449,ktoe
+2006-01-01,2006,electricity,electricity,Electricity,Energie electrică,Villamos energia,-367.412,ktoe
+2006-01-01,2006,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1578.275,ktoe
+2006-01-01,2006,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,14198.667,ktoe
+2006-01-01,2006,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1452.794,ktoe
+2006-01-01,2006,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10466.711,ktoe
+2006-01-01,2006,other,other,Other,Altele,Egyéb,98.739,ktoe
+2006-01-01,2006,solar,solar,Solar,Energie solară,Napenergia,0,ktoe
+2006-01-01,2006,wind,wind,Wind,Energie eoliană,Szélenergia,0.048,ktoe
+2007-01-01,2007,_T,_T,Total,Total,Összesen,39804.924,ktoe
+2007-01-01,2007,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3355.134,ktoe
+2007-01-01,2007,coal,coal,Coal,Cărbune,Szén,10096.858,ktoe
+2007-01-01,2007,electricity,electricity,Electricity,Energie electrică,Villamos energia,-179.708,ktoe
+2007-01-01,2007,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1372.826,ktoe
+2007-01-01,2007,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,12761.995,ktoe
+2007-01-01,2007,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,1988.564,ktoe
+2007-01-01,2007,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10283.668,ktoe
+2007-01-01,2007,other,other,Other,Altele,Egyéb,125.346,ktoe
+2007-01-01,2007,solar,solar,Solar,Energie solară,Napenergia,0.024,ktoe
+2007-01-01,2007,wind,wind,Wind,Energie eoliană,Szélenergia,0.217,ktoe
+2008-01-01,2008,_T,_T,Total,Total,Összesen,39619.844,ktoe
+2008-01-01,2008,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3839.1,ktoe
+2008-01-01,2008,coal,coal,Coal,Cărbune,Szén,9565.594,ktoe
+2008-01-01,2008,electricity,electricity,Electricity,Energie electrică,Villamos energia,-365.262,ktoe
+2008-01-01,2008,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1478.568,ktoe
+2008-01-01,2008,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,12159.458,ktoe
+2008-01-01,2008,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2895.787,ktoe
+2008-01-01,2008,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9946.07,ktoe
+2008-01-01,2008,other,other,Other,Altele,Egyéb,100.076,ktoe
+2008-01-01,2008,solar,solar,Solar,Energie solară,Napenergia,0.025,ktoe
+2008-01-01,2008,wind,wind,Wind,Energie eoliană,Szélenergia,0.428,ktoe
+2009-01-01,2009,_T,_T,Total,Total,Összesen,34791.721,ktoe
+2009-01-01,2009,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3908.49,ktoe
+2009-01-01,2009,coal,coal,Coal,Cărbune,Szén,7528.535,ktoe
+2009-01-01,2009,electricity,electricity,Electricity,Energie electrică,Villamos energia,-197.334,ktoe
+2009-01-01,2009,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1335.642,ktoe
+2009-01-01,2009,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,10580.353,ktoe
+2009-01-01,2009,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2979.6,ktoe
+2009-01-01,2009,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8610.919,ktoe
+2009-01-01,2009,other,other,Other,Altele,Egyéb,44.664,ktoe
+2009-01-01,2009,solar,solar,Solar,Energie solară,Napenergia,0.074,ktoe
+2009-01-01,2009,wind,wind,Wind,Energie eoliană,Szélenergia,0.78,ktoe
+2010-01-01,2010,_T,_T,Total,Total,Összesen,35005.046,ktoe
+2010-01-01,2010,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,4101.553,ktoe
+2010-01-01,2010,coal,coal,Coal,Cărbune,Szén,6956.591,ktoe
+2010-01-01,2010,electricity,electricity,Electricity,Energie electrică,Villamos energia,-195.529,ktoe
+2010-01-01,2010,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1709.62,ktoe
+2010-01-01,2010,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,10788.392,ktoe
+2010-01-01,2010,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2922.83,ktoe
+2010-01-01,2010,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8641.695,ktoe
+2010-01-01,2010,other,other,Other,Altele,Egyéb,53.454,ktoe
+2010-01-01,2010,solar,solar,Solar,Energie solară,Napenergia,0.099,ktoe
+2010-01-01,2010,wind,wind,Wind,Energie eoliană,Szélenergia,26.341,ktoe
+2011-01-01,2011,_T,_T,Total,Total,Összesen,35751.372,ktoe
+2011-01-01,2011,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3657.789,ktoe
+2011-01-01,2011,coal,coal,Coal,Cărbune,Szén,8100.832,ktoe
+2011-01-01,2011,electricity,electricity,Electricity,Energie electrică,Villamos energia,-163.887,ktoe
+2011-01-01,2011,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1266.351,ktoe
+2011-01-01,2011,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,11105.052,ktoe
+2011-01-01,2011,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2978.9,ktoe
+2011-01-01,2011,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8634.34,ktoe
+2011-01-01,2011,other,other,Other,Altele,Egyéb,52.546,ktoe
+2011-01-01,2011,solar,solar,Solar,Energie solară,Napenergia,0.171,ktoe
+2011-01-01,2011,wind,wind,Wind,Energie eoliană,Szélenergia,119.278,ktoe
+2012-01-01,2012,_T,_T,Total,Total,Összesen,34984.567,ktoe
+2012-01-01,2012,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3906.527,ktoe
+2012-01-01,2012,coal,coal,Coal,Cărbune,Szén,7560.435,ktoe
+2012-01-01,2012,electricity,electricity,Electricity,Energie electrică,Villamos energia,21.754,ktoe
+2012-01-01,2012,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1037.515,ktoe
+2012-01-01,2012,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,10777.386,ktoe
+2012-01-01,2012,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,3008.49,ktoe
+2012-01-01,2012,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8394.004,ktoe
+2012-01-01,2012,other,other,Other,Altele,Egyéb,50.684,ktoe
+2012-01-01,2012,solar,solar,Solar,Energie solară,Napenergia,0.784,ktoe
+2012-01-01,2012,wind,wind,Wind,Energie eoliană,Szélenergia,226.988,ktoe
+2013-01-01,2013,_T,_T,Total,Total,Összesen,31867.864,ktoe
+2013-01-01,2013,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3813.912,ktoe
+2013-01-01,2013,coal,coal,Coal,Cărbune,Szén,5716.286,ktoe
+2013-01-01,2013,electricity,electricity,Electricity,Energie electrică,Villamos energia,-173.345,ktoe
+2013-01-01,2013,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1286.003,ktoe
+2013-01-01,2013,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9838.951,ktoe
+2013-01-01,2013,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2922.2,ktoe
+2013-01-01,2013,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,7971.827,ktoe
+2013-01-01,2013,other,other,Other,Altele,Egyéb,67.02,ktoe
+2013-01-01,2013,solar,solar,Solar,Energie solară,Napenergia,36.342,ktoe
+2013-01-01,2013,wind,wind,Wind,Energie eoliană,Szélenergia,388.668,ktoe
+2014-01-01,2014,_T,_T,Total,Total,Összesen,31585.346,ktoe
+2014-01-01,2014,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3805.804,ktoe
+2014-01-01,2014,coal,coal,Coal,Cărbune,Szén,5734.449,ktoe
+2014-01-01,2014,electricity,electricity,Electricity,Energie electrică,Villamos energia,-612.726,ktoe
+2014-01-01,2014,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1616.902,ktoe
+2014-01-01,2014,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9349.205,ktoe
+2014-01-01,2014,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2941.2,ktoe
+2014-01-01,2014,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,7979.691,ktoe
+2014-01-01,2014,other,other,Other,Altele,Egyéb,98.141,ktoe
+2014-01-01,2014,solar,solar,Solar,Energie solară,Napenergia,139.499,ktoe
+2014-01-01,2014,wind,wind,Wind,Energie eoliană,Szélenergia,533.182,ktoe
+2015-01-01,2015,_T,_T,Total,Total,Összesen,31872.952,ktoe
+2015-01-01,2015,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3735.678,ktoe
+2015-01-01,2015,coal,coal,Coal,Cărbune,Szén,5900.42,ktoe
+2015-01-01,2015,electricity,electricity,Electricity,Energie electrică,Villamos energia,-578.504,ktoe
+2015-01-01,2015,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1430.101,ktoe
+2015-01-01,2015,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,8917.304,ktoe
+2015-01-01,2015,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2940.1,ktoe
+2015-01-01,2015,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8648.524,ktoe
+2015-01-01,2015,other,other,Other,Altele,Egyéb,101.103,ktoe
+2015-01-01,2015,solar,solar,Solar,Energie solară,Napenergia,170.923,ktoe
+2015-01-01,2015,wind,wind,Wind,Energie eoliană,Szélenergia,607.303,ktoe
+2016-01-01,2016,_T,_T,Total,Total,Összesen,31794.949,ktoe
+2016-01-01,2016,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3883.007,ktoe
+2016-01-01,2016,coal,coal,Coal,Cărbune,Szén,5287.38,ktoe
+2016-01-01,2016,electricity,electricity,Electricity,Energie electrică,Villamos energia,-431.384,ktoe
+2016-01-01,2016,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1550.147,ktoe
+2016-01-01,2016,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9023.741,ktoe
+2016-01-01,2016,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2810.7,ktoe
+2016-01-01,2016,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,8832.148,ktoe
+2016-01-01,2016,other,other,Other,Altele,Egyéb,115.578,ktoe
+2016-01-01,2016,solar,solar,Solar,Energie solară,Napenergia,156.995,ktoe
+2016-01-01,2016,wind,wind,Wind,Energie eoliană,Szélenergia,566.638,ktoe
+2017-01-01,2017,_T,_T,Total,Total,Összesen,33534.594,ktoe
+2017-01-01,2017,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3956.629,ktoe
+2017-01-01,2017,coal,coal,Coal,Cărbune,Szén,5400.528,ktoe
+2017-01-01,2017,electricity,electricity,Electricity,Energie electrică,Villamos energia,-248.807,ktoe
+2017-01-01,2017,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1246.299,ktoe
+2017-01-01,2017,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9707.884,ktoe
+2017-01-01,2017,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2907,ktoe
+2017-01-01,2017,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9633.134,ktoe
+2017-01-01,2017,other,other,Other,Altele,Egyéb,134.769,ktoe
+2017-01-01,2017,solar,solar,Solar,Energie solară,Napenergia,160.296,ktoe
+2017-01-01,2017,wind,wind,Wind,Energie eoliană,Szélenergia,636.862,ktoe
+2018-01-01,2018,_T,_T,Total,Total,Összesen,33592.144,ktoe
+2018-01-01,2018,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3782.355,ktoe
+2018-01-01,2018,coal,coal,Coal,Cărbune,Szén,5061.807,ktoe
+2018-01-01,2018,electricity,electricity,Electricity,Energie electrică,Villamos energia,-218.782,ktoe
+2018-01-01,2018,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1518.848,ktoe
+2018-01-01,2018,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9942.38,ktoe
+2018-01-01,2018,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2877,ktoe
+2018-01-01,2018,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9721.016,ktoe
+2018-01-01,2018,other,other,Other,Altele,Egyéb,210.894,ktoe
+2018-01-01,2018,solar,solar,Solar,Energie solară,Napenergia,153.012,ktoe
+2018-01-01,2018,wind,wind,Wind,Energie eoliană,Szélenergia,543.613,ktoe
+2019-01-01,2019,_T,_T,Total,Total,Összesen,33205.199,ktoe
+2019-01-01,2019,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3897.307,ktoe
+2019-01-01,2019,coal,coal,Coal,Cărbune,Szén,4908.101,ktoe
+2019-01-01,2019,electricity,electricity,Electricity,Energie electrică,Villamos energia,130.526,ktoe
+2019-01-01,2019,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1339.692,ktoe
+2019-01-01,2019,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9264.815,ktoe
+2019-01-01,2019,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2846,ktoe
+2019-01-01,2019,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9889.934,ktoe
+2019-01-01,2019,other,other,Other,Altele,Egyéb,192.896,ktoe
+2019-01-01,2019,solar,solar,Solar,Energie solară,Napenergia,153.571,ktoe
+2019-01-01,2019,wind,wind,Wind,Energie eoliană,Szélenergia,582.357,ktoe
+2020-01-01,2020,_T,_T,Total,Total,Összesen,32221.845,ktoe
+2020-01-01,2020,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3898.296,ktoe
+2020-01-01,2020,coal,coal,Coal,Cărbune,Szén,3498.259,ktoe
+2020-01-01,2020,electricity,electricity,Electricity,Energie electrică,Villamos energia,240.096,ktoe
+2020-01-01,2020,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1322.549,ktoe
+2020-01-01,2020,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9684.052,ktoe
+2020-01-01,2020,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2887,ktoe
+2020-01-01,2020,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,9641.587,ktoe
+2020-01-01,2020,other,other,Other,Altele,Egyéb,302.985,ktoe
+2020-01-01,2020,solar,solar,Solar,Energie solară,Napenergia,149.818,ktoe
+2020-01-01,2020,wind,wind,Wind,Energie eoliană,Szélenergia,597.202,ktoe
+2021-01-01,2021,_T,_T,Total,Total,Összesen,34291.034,ktoe
+2021-01-01,2021,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,4159.601,ktoe
+2021-01-01,2021,coal,coal,Coal,Cărbune,Szén,4062.334,ktoe
+2021-01-01,2021,electricity,electricity,Electricity,Energie electrică,Villamos energia,189.042,ktoe
+2021-01-01,2021,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1497.157,ktoe
+2021-01-01,2021,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,9945.917,ktoe
+2021-01-01,2021,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2866,ktoe
+2021-01-01,2021,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10512.097,ktoe
+2021-01-01,2021,other,other,Other,Altele,Egyéb,345.851,ktoe
+2021-01-01,2021,solar,solar,Solar,Energie solară,Napenergia,147.638,ktoe
+2021-01-01,2021,wind,wind,Wind,Energie eoliană,Szélenergia,565.396,ktoe
+2022-01-01,2022,_T,_T,Total,Total,Összesen,31655.289,ktoe
+2022-01-01,2022,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,4005.944,ktoe
+2022-01-01,2022,coal,coal,Coal,Cărbune,Szén,3531.436,ktoe
+2022-01-01,2022,electricity,electricity,Electricity,Energie electrică,Villamos energia,105.234,ktoe
+2022-01-01,2022,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1201.778,ktoe
+2022-01-01,2022,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,8349.351,ktoe
+2022-01-01,2022,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2822,ktoe
+2022-01-01,2022,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10512.348,ktoe
+2022-01-01,2022,other,other,Other,Altele,Egyéb,353.815,ktoe
+2022-01-01,2022,solar,solar,Solar,Energie solară,Napenergia,171.76,ktoe
+2022-01-01,2022,wind,wind,Wind,Energie eoliană,Szélenergia,601.623,ktoe
+2023-01-01,2023,_T,_T,Total,Total,Összesen,31098.231,ktoe
+2023-01-01,2023,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3735.12,ktoe
+2023-01-01,2023,coal,coal,Coal,Cărbune,Szén,2605.077,ktoe
+2023-01-01,2023,electricity,electricity,Electricity,Energie electrică,Villamos energia,-259.534,ktoe
+2023-01-01,2023,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1559.503,ktoe
+2023-01-01,2023,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,7838.458,ktoe
+2023-01-01,2023,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2867,ktoe
+2023-01-01,2023,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,11108.093,ktoe
+2023-01-01,2023,other,other,Other,Altele,Egyéb,803.17,ktoe
+2023-01-01,2023,solar,solar,Solar,Energie solară,Napenergia,192.332,ktoe
+2023-01-01,2023,wind,wind,Wind,Energie eoliană,Szélenergia,649.011,ktoe
+2024-01-01,2024,_T,_T,Total,Total,Összesen,30980.157,ktoe
+2024-01-01,2024,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3740.054,ktoe
+2024-01-01,2024,coal,coal,Coal,Cărbune,Szén,2246.587,ktoe
+2024-01-01,2024,electricity,electricity,Electricity,Energie electrică,Villamos energia,254.3,ktoe
+2024-01-01,2024,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1220.344,ktoe
+2024-01-01,2024,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,8124.276,ktoe
+2024-01-01,2024,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2803,ktoe
+2024-01-01,2024,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10948.118,ktoe
+2024-01-01,2024,other,other,Other,Altele,Egyéb,802.227,ktoe
+2024-01-01,2024,solar,solar,Solar,Energie solară,Napenergia,295.225,ktoe
+2024-01-01,2024,wind,wind,Wind,Energie eoliană,Szélenergia,546.026,ktoe
+2025-01-01,2025,_T,_T,Total,Total,Összesen,30452.623,ktoe
+2025-01-01,2025,biomass,biomass,Biomass & biofuels,Biomasă și biocombustibili,Biomassza és bioüzemanyagok,3757.699,ktoe
+2025-01-01,2025,coal,coal,Coal,Cărbune,Szén,2035.66,ktoe
+2025-01-01,2025,electricity,electricity,Electricity,Energie electrică,Villamos energia,321.877,ktoe
+2025-01-01,2025,hydro,hydro,Hydro,Energie hidroelectrică,Vízenergia,1049.718,ktoe
+2025-01-01,2025,natural_gas,natural_gas,Natural gas,Gaze naturale,Földgáz,8208.081,ktoe
+2025-01-01,2025,nuclear,nuclear,Nuclear,Energie nucleară,Nukleáris energia,2802,ktoe
+2025-01-01,2025,oil,oil,Oil,Petrol și produse petroliere,Kőolaj és kőolajtermékek,10721.541,ktoe
+2025-01-01,2025,other,other,Other,Altele,Egyéb,643.88,ktoe
+2025-01-01,2025,solar,solar,Solar,Energie solară,Napenergia,392.292,ktoe
+2025-01-01,2025,wind,wind,Wind,Energie eoliană,Szélenergia,519.875,ktoe
