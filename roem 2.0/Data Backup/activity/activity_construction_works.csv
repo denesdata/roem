@@ -2079,11 +2079,19 @@ period,period_label,series,activity,activity_label_en,activity_label_ro,activity
 2026-08-01,2026-08,F_CC12,F_CC12,Non-residential buildings,Clădiri nerezidențiale,Nem lakóépületek,161.1,index_2021_100
 2026-08-01,2026-08,F_CC2,F_CC2,Civil engineering works,Inginerie civilă,Mélyépítés,205.4,index_2021_100
 2026-08-01,2026-08,F_CC1,F_CC1,Buildings,Construcții de clădiri,Magasépítés,144.7,index_2021_100
-2026-09-01,2026-09,F,F,Construction,Construcții,Építőipar,159.1,index_2021_100
-2026-09-01,2026-09,new_construction,new_construction,New construction,Construcții noi,Új építés,156.8,index_2021_100
-2026-09-01,2026-09,capital_repair,capital_repair,Capital repair works,Lucrări de reparații capitale,Tőkejellegű felújítás,257.4,index_2021_100
-2026-09-01,2026-09,current_repair,current_repair,Current repair works,Lucrări de reparații curente,Folyó javítás,120.3,index_2021_100
-2026-09-01,2026-09,F_CC11,F_CC11,Residential buildings,Clădiri rezidențiale,Lakóépületek,112.1,index_2021_100
-2026-09-01,2026-09,F_CC12,F_CC12,Non-residential buildings,Clădiri nerezidențiale,Nem lakóépületek,132.6,index_2021_100
-2026-09-01,2026-09,F_CC2,F_CC2,Civil engineering works,Inginerie civilă,Mélyépítés,193.9,index_2021_100
-2026-09-01,2026-09,F_CC1,F_CC1,Buildings,Construcții de clădiri,Magasépítés,123.9,index_2021_100
+2026-09-01,2026-09,F,F,Construction,Construcții,Építőipar,154.9,index_2021_100
+2026-09-01,2026-09,new_construction,new_construction,New construction,Construcții noi,Új építés,153.4,index_2021_100
+2026-09-01,2026-09,capital_repair,capital_repair,Capital repair works,Lucrări de reparații capitale,Tőkejellegű felújítás,253.1,index_2021_100
+2026-09-01,2026-09,current_repair,current_repair,Current repair works,Lucrări de reparații curente,Folyó javítás,117.7,index_2021_100
+2026-09-01,2026-09,F_CC11,F_CC11,Residential buildings,Clădiri rezidențiale,Lakóépületek,107.8,index_2021_100
+2026-09-01,2026-09,F_CC12,F_CC12,Non-residential buildings,Clădiri nerezidențiale,Nem lakóépületek,130.1,index_2021_100
+2026-09-01,2026-09,F_CC2,F_CC2,Civil engineering works,Inginerie civilă,Mélyépítés,190.7,index_2021_100
+2026-09-01,2026-09,F_CC1,F_CC1,Buildings,Construcții de clădiri,Magasépítés,120,index_2021_100
+2026-10-01,2026-10,F,F,Construction,Construcții,Építőipar,139.7,index_2021_100
+2026-10-01,2026-10,new_construction,new_construction,New construction,Construcții noi,Új építés,135.2,index_2021_100
+2026-10-01,2026-10,capital_repair,capital_repair,Capital repair works,Lucrări de reparații capitale,Tőkejellegű felújítás,217.9,index_2021_100
+2026-10-01,2026-10,current_repair,current_repair,Current repair works,Lucrări de reparații curente,Folyó javítás,101.3,index_2021_100
+2026-10-01,2026-10,F_CC11,F_CC11,Residential buildings,Clădiri rezidențiale,Lakóépületek,88.5,index_2021_100
+2026-10-01,2026-10,F_CC12,F_CC12,Non-residential buildings,Clădiri nerezidențiale,Nem lakóépületek,116,index_2021_100
+2026-10-01,2026-10,F_CC2,F_CC2,Civil engineering works,Inginerie civilă,Mélyépítés,171.9,index_2021_100
+2026-10-01,2026-10,F_CC1,F_CC1,Buildings,Construcții de clădiri,Magasépítés,103.9,index_2021_100
