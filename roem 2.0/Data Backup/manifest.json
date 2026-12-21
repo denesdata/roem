@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T04:20:05+00:00",
+ "generated_at": "2026-12-21T04:20:05+00:00",
  "api": "https://roem-api.csaladen.es",
  "files": [
   {
@@ -839,16 +839,16 @@
    "tile": "markets_bitcoin",
    "dataset": "markets_bitcoin",
    "view": null,
-   "bytes": 13332,
-   "sha256": "a19b89ec6710d1e7f3d96028b8dfd438dda62ffbef8628feb0ff2d80a559c725",
+   "bytes": 13370,
+   "sha256": "013166168148265b4db3d220ea46a71022c25fa459bda981c50cb3da5381e215",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
-   "rows": 351,
-   "published": "2026-12-20T00:40:08.200257+00:00",
+   "rows": 352,
+   "published": "2026-12-21T00:40:07.035937+00:00",
    "period_from": "2026-01-02",
-   "period_to": "2026-12-18"
+   "period_to": "2026-12-19"
   },
   {
    "file": "markets/markets_bitcoin_last30.csv",
@@ -856,15 +856,15 @@
    "dataset": "markets_bitcoin",
    "view": null,
    "bytes": 1177,
-   "sha256": "4b311af6f75bc95543cf61a7f8c27f6e5b04bb076f60e6afb5e3bad76c009501",
+   "sha256": "df655723f2109dcf85feb09b4120cdecc7a1d768d9452cbdb28e64bb78a84419",
    "title": "Bitcoin price",
    "source": "yahoo",
    "unit": "usd",
    "frequency": "D",
    "rows": 30,
-   "published": "2026-12-20T00:40:08.450619+00:00",
-   "period_from": "2026-11-19",
-   "period_to": "2026-12-18"
+   "published": "2026-12-21T00:40:07.285733+00:00",
+   "period_from": "2026-11-20",
+   "period_to": "2026-12-19"
   },
   {
    "file": "markets/markets_gold.csv",
