@@ -1,6 +1,4 @@
 period,period_label,series,value,unit
-2026-11-06,2026-11-06,_Z,7376.86,index_points
-2026-11-09,2026-11-09,_Z,7549.94,index_points
 2026-11-10,2026-11-10,_Z,7520.93,index_points
 2026-11-11,2026-11-11,_Z,7619.38,index_points
 2026-11-12,2026-11-12,_Z,7592.4,index_points
@@ -29,3 +27,5 @@ period,period_label,series,value,unit
 2026-12-16,2026-12-16,_Z,6974.08,index_points
 2026-12-17,2026-12-17,_Z,7196.6,index_points
 2026-12-18,2026-12-18,_Z,7301.33,index_points
+2026-12-21,2026-12-21,_Z,7349.16,index_points
+2026-12-22,2026-12-22,_Z,7318.07,index_points
