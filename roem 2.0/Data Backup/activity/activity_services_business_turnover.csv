@@ -3500,27 +3500,52 @@ period,period_label,series,activity,activity_label_en,activity_label_ro,activity
 2026-08-01,2026-08,N80,N80,Security and investigation activities,Activități de securitate și investigații,Biztonsági és nyomozói tevékenységek,95.8,index_2021_100
 2026-08-01,2026-08,N82,N82,"Office administrative, office support and other business support activities",Activități de administrare de birouri; suport și alte servicii de sprijin pentru afaceri,Irodai adminisztratív; irodai támogató és egyéb üzleti támogató tevékenységek,140.5,index_2021_100
 2026-09-01,2026-09,_T,_T,Total,Total,Összesen,137.5,index_2021_100
-2026-09-01,2026-09,H_X_H53,H_X_H53,Transportation and storage except postal and courier activities,Transporturi (cu excepția activităților de poștă și curierat),Szállítás,125,index_2021_100
-2026-09-01,2026-09,H49,H49,Land transport and transport via pipelines,Transport terestru și prin conducte,Közúti szállítás és csővezetékes szállítás,114.4,index_2021_100
-2026-09-01,2026-09,H50,H50,Water transport,Transport pe apă,Vízi szállítás,194.6,index_2021_100
-2026-09-01,2026-09,H51,H51,Air transport,Transport aerian,Légi szállítás,124.9,index_2021_100
-2026-09-01,2026-09,H52,H52,Warehousing and support activities for transportation,Depozitare și activități de sprijin pentru transport,Raktározás és szállítást kiegészítő tevékenységek,160.4,index_2021_100
-2026-09-01,2026-09,post_telecom,post_telecom,Communications (postal and courier activities; telecommunications: H53 + J61),Comunicare,Kommunikáció,116,index_2021_100
-2026-09-01,2026-09,H53,H53,Postal and courier activities,Activități poștale și de curierat,Postai és futárszolgálati tevékenységek,153.3,index_2021_100
+2026-09-01,2026-09,H_X_H53,H_X_H53,Transportation and storage except postal and courier activities,Transporturi (cu excepția activităților de poștă și curierat),Szállítás,125.3,index_2021_100
+2026-09-01,2026-09,H49,H49,Land transport and transport via pipelines,Transport terestru și prin conducte,Közúti szállítás és csővezetékes szállítás,114.1,index_2021_100
+2026-09-01,2026-09,H50,H50,Water transport,Transport pe apă,Vízi szállítás,197.9,index_2021_100
+2026-09-01,2026-09,H51,H51,Air transport,Transport aerian,Légi szállítás,125.4,index_2021_100
+2026-09-01,2026-09,H52,H52,Warehousing and support activities for transportation,Depozitare și activități de sprijin pentru transport,Raktározás és szállítást kiegészítő tevékenységek,160.8,index_2021_100
+2026-09-01,2026-09,post_telecom,post_telecom,Communications (postal and courier activities; telecommunications: H53 + J61),Comunicare,Kommunikáció,116.1,index_2021_100
+2026-09-01,2026-09,H53,H53,Postal and courier activities,Activități poștale și de curierat,Postai és futárszolgálati tevékenységek,153.7,index_2021_100
 2026-09-01,2026-09,J61,J61,Telecommunications,Telecomunicații,Távközlés,102.4,index_2021_100
-2026-09-01,2026-09,J59_J60,J59_J60,"Motion picture, video, television programme production; programming and broadcasting activities",Activități de producție de filme și videoclipuri; programe TV; transmiterea și difuzarea programelor,Film- és videogyártás; televíziós műsorgyártás; műsorok sugárzása és terjesztése,100.4,index_2021_100
-2026-09-01,2026-09,J59,J59,"Motion picture, video and television programme production, sound recording and music publishing activities",Producția de filme; videoclipuri și programe de televiziune; înregistrări sonore și activități de editare muzicală,Mozgókép-; videó- és televíziós műsorgyártás; hangfelvétel és zenei kiadói tevékenységek,136.6,index_2021_100
-2026-09-01,2026-09,J60,J60,Programming and broadcasting activities,Activități de programare și difuzare,Műsorszolgáltatási tevékenységek,85.1,index_2021_100
-2026-09-01,2026-09,J62_J63,J62_J63,"Computer programming, consultancy, and information service activities",Activități de servicii IT,IT szolgáltatási tevékenységek,152.5,index_2021_100
-2026-09-01,2026-09,J62,J62,"Computer programming, consultancy and related activities",Programare pe calculator; consultanță și activități conexe,Számítógépes programozás; tanácsadás és kapcsolódó tevékenységek,148.4,index_2021_100
-2026-09-01,2026-09,J63,J63,Information service activities,Activități de furnizare de informații,Információs szolgáltatások,164.6,index_2021_100
-2026-09-01,2026-09,oth_ent_svc,oth_ent_svc,Other services mainly provided to enterprises,Alte servicii oferite în principal întreprinderilor,Elsősorban vállalkozásoknak nyújtott egyéb szolgáltatások,140.9,index_2021_100
-2026-09-01,2026-09,J58,J58,Publishing activities,Activități editoriale,Kiadói tevékenységek,150.1,index_2021_100
-2026-09-01,2026-09,L68,L68,Real estate activities,Activități imobiliare,Ingatlanügyletek,131.9,index_2021_100
-2026-09-01,2026-09,M71,M71,Architectural and engineering activities; technical testing and analysis,Activități de arhitectură și inginerie; testări și analize tehnice,Építészeti és mérnöki tevékenységek; műszaki vizsgálat és elemzés,139.4,index_2021_100
-2026-09-01,2026-09,M73,M73,Advertising and market research,Publicitate și studii de piață,Reklám és piackutatás,112,index_2021_100
-2026-09-01,2026-09,M74,M74,"Other professional, scientific and technical activities",Alte activități profesionale; științifice și tehnice,Egyéb szakmai; tudományos és műszaki tevékenységek,139.1,index_2021_100
-2026-09-01,2026-09,N77,N77,Rental and leasing activities,Activități de închiriere și leasing,Bérleti és lízingtevékenységek,192.1,index_2021_100
-2026-09-01,2026-09,N78,N78,Employment activities,Activități de ocupare a forței de muncă,Foglalkoztatással kapcsolatos tevékenységek,163.2,index_2021_100
+2026-09-01,2026-09,J59_J60,J59_J60,"Motion picture, video, television programme production; programming and broadcasting activities",Activități de producție de filme și videoclipuri; programe TV; transmiterea și difuzarea programelor,Film- és videogyártás; televíziós műsorgyártás; műsorok sugárzása és terjesztése,99.9,index_2021_100
+2026-09-01,2026-09,J59,J59,"Motion picture, video and television programme production, sound recording and music publishing activities",Producția de filme; videoclipuri și programe de televiziune; înregistrări sonore și activități de editare muzicală,Mozgókép-; videó- és televíziós műsorgyártás; hangfelvétel és zenei kiadói tevékenységek,136.5,index_2021_100
+2026-09-01,2026-09,J60,J60,Programming and broadcasting activities,Activități de programare și difuzare,Műsorszolgáltatási tevékenységek,84.4,index_2021_100
+2026-09-01,2026-09,J62_J63,J62_J63,"Computer programming, consultancy, and information service activities",Activități de servicii IT,IT szolgáltatási tevékenységek,151.5,index_2021_100
+2026-09-01,2026-09,J62,J62,"Computer programming, consultancy and related activities",Programare pe calculator; consultanță și activități conexe,Számítógépes programozás; tanácsadás és kapcsolódó tevékenységek,148.2,index_2021_100
+2026-09-01,2026-09,J63,J63,Information service activities,Activități de furnizare de informații,Információs szolgáltatások,166.3,index_2021_100
+2026-09-01,2026-09,oth_ent_svc,oth_ent_svc,Other services mainly provided to enterprises,Alte servicii oferite în principal întreprinderilor,Elsősorban vállalkozásoknak nyújtott egyéb szolgáltatások,140.7,index_2021_100
+2026-09-01,2026-09,J58,J58,Publishing activities,Activități editoriale,Kiadói tevékenységek,150.5,index_2021_100
+2026-09-01,2026-09,L68,L68,Real estate activities,Activități imobiliare,Ingatlanügyletek,131.7,index_2021_100
+2026-09-01,2026-09,M71,M71,Architectural and engineering activities; technical testing and analysis,Activități de arhitectură și inginerie; testări și analize tehnice,Építészeti és mérnöki tevékenységek; műszaki vizsgálat és elemzés,138.4,index_2021_100
+2026-09-01,2026-09,M73,M73,Advertising and market research,Publicitate și studii de piață,Reklám és piackutatás,111.8,index_2021_100
+2026-09-01,2026-09,M74,M74,"Other professional, scientific and technical activities",Alte activități profesionale; științifice și tehnice,Egyéb szakmai; tudományos és műszaki tevékenységek,139.4,index_2021_100
+2026-09-01,2026-09,N77,N77,Rental and leasing activities,Activități de închiriere și leasing,Bérleti és lízingtevékenységek,189.3,index_2021_100
+2026-09-01,2026-09,N78,N78,Employment activities,Activități de ocupare a forței de muncă,Foglalkoztatással kapcsolatos tevékenységek,162.2,index_2021_100
 2026-09-01,2026-09,N80,N80,Security and investigation activities,Activități de securitate și investigații,Biztonsági és nyomozói tevékenységek,95.3,index_2021_100
-2026-09-01,2026-09,N82,N82,"Office administrative, office support and other business support activities",Activități de administrare de birouri; suport și alte servicii de sprijin pentru afaceri,Irodai adminisztratív; irodai támogató és egyéb üzleti támogató tevékenységek,148,index_2021_100
+2026-09-01,2026-09,N82,N82,"Office administrative, office support and other business support activities",Activități de administrare de birouri; suport și alte servicii de sprijin pentru afaceri,Irodai adminisztratív; irodai támogató és egyéb üzleti támogató tevékenységek,148.5,index_2021_100
+2026-10-01,2026-10,_T,_T,Total,Total,Összesen,137.3,index_2021_100
+2026-10-01,2026-10,H_X_H53,H_X_H53,Transportation and storage except postal and courier activities,Transporturi (cu excepția activităților de poștă și curierat),Szállítás,123.7,index_2021_100
+2026-10-01,2026-10,H49,H49,Land transport and transport via pipelines,Transport terestru și prin conducte,Közúti szállítás és csővezetékes szállítás,109.4,index_2021_100
+2026-10-01,2026-10,H50,H50,Water transport,Transport pe apă,Vízi szállítás,194.1,index_2021_100
+2026-10-01,2026-10,H51,H51,Air transport,Transport aerian,Légi szállítás,132.2,index_2021_100
+2026-10-01,2026-10,H52,H52,Warehousing and support activities for transportation,Depozitare și activități de sprijin pentru transport,Raktározás és szállítást kiegészítő tevékenységek,167.1,index_2021_100
+2026-10-01,2026-10,post_telecom,post_telecom,Communications (postal and courier activities; telecommunications: H53 + J61),Comunicare,Kommunikáció,117.8,index_2021_100
+2026-10-01,2026-10,H53,H53,Postal and courier activities,Activități poștale și de curierat,Postai és futárszolgálati tevékenységek,155,index_2021_100
+2026-10-01,2026-10,J61,J61,Telecommunications,Telecomunicații,Távközlés,104.7,index_2021_100
+2026-10-01,2026-10,J59_J60,J59_J60,"Motion picture, video, television programme production; programming and broadcasting activities",Activități de producție de filme și videoclipuri; programe TV; transmiterea și difuzarea programelor,Film- és videogyártás; televíziós műsorgyártás; műsorok sugárzása és terjesztése,92.2,index_2021_100
+2026-10-01,2026-10,J59,J59,"Motion picture, video and television programme production, sound recording and music publishing activities",Producția de filme; videoclipuri și programe de televiziune; înregistrări sonore și activități de editare muzicală,Mozgókép-; videó- és televíziós műsorgyártás; hangfelvétel és zenei kiadói tevékenységek,130,index_2021_100
+2026-10-01,2026-10,J60,J60,Programming and broadcasting activities,Activități de programare și difuzare,Műsorszolgáltatási tevékenységek,76.8,index_2021_100
+2026-10-01,2026-10,J62_J63,J62_J63,"Computer programming, consultancy, and information service activities",Activități de servicii IT,IT szolgáltatási tevékenységek,156.1,index_2021_100
+2026-10-01,2026-10,J62,J62,"Computer programming, consultancy and related activities",Programare pe calculator; consultanță și activități conexe,Számítógépes programozás; tanácsadás és kapcsolódó tevékenységek,152,index_2021_100
+2026-10-01,2026-10,J63,J63,Information service activities,Activități de furnizare de informații,Információs szolgáltatások,169,index_2021_100
+2026-10-01,2026-10,oth_ent_svc,oth_ent_svc,Other services mainly provided to enterprises,Alte servicii oferite în principal întreprinderilor,Elsősorban vállalkozásoknak nyújtott egyéb szolgáltatások,136.4,index_2021_100
+2026-10-01,2026-10,J58,J58,Publishing activities,Activități editoriale,Kiadói tevékenységek,150.1,index_2021_100
+2026-10-01,2026-10,L68,L68,Real estate activities,Activități imobiliare,Ingatlanügyletek,130.8,index_2021_100
+2026-10-01,2026-10,M71,M71,Architectural and engineering activities; technical testing and analysis,Activități de arhitectură și inginerie; testări și analize tehnice,Építészeti és mérnöki tevékenységek; műszaki vizsgálat és elemzés,133.7,index_2021_100
+2026-10-01,2026-10,M73,M73,Advertising and market research,Publicitate și studii de piață,Reklám és piackutatás,115.3,index_2021_100
+2026-10-01,2026-10,M74,M74,"Other professional, scientific and technical activities",Alte activități profesionale; științifice și tehnice,Egyéb szakmai; tudományos és műszaki tevékenységek,130.3,index_2021_100
+2026-10-01,2026-10,N77,N77,Rental and leasing activities,Activități de închiriere și leasing,Bérleti és lízingtevékenységek,174.8,index_2021_100
+2026-10-01,2026-10,N78,N78,Employment activities,Activități de ocupare a forței de muncă,Foglalkoztatással kapcsolatos tevékenységek,157.1,index_2021_100
+2026-10-01,2026-10,N80,N80,Security and investigation activities,Activități de securitate și investigații,Biztonsági és nyomozói tevékenységek,95.1,index_2021_100
+2026-10-01,2026-10,N82,N82,"Office administrative, office support and other business support activities",Activități de administrare de birouri; suport și alte servicii de sprijin pentru afaceri,Irodai adminisztratív; irodai támogató és egyéb üzleti támogató tevékenységek,152.7,index_2021_100
